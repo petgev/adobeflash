@@ -1,0 +1,1458 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter id="PBS0000" entity.id="92839736">
+<title id="v9372374" entity.id="92839737">
+<content.unit id="v9372375">
+<para id="v9372376" language="en_ww">Problem solving</para>
+</content.unit>
+</title><overview id="v9372377" entity.id="92839774"><toc id="v9372380"/></overview><break id="v28899454" entity.id="92839812"/><section id="PBS0010" entity.id="92839813" s-topic="no-cks"><title id="v9372381" entity.id="92839814">
+<content.unit id="v9372382">
+<para id="v9372383" language="en_ww" forreview="yes">Problem-solving checklist</para>
+</content.unit>
+</title><break id="v28899524" entity.id="92839888"/><section id="PBS0020" entity.id="92839889" s-topic="no-cks"><title id="v9372387" entity.id="92839890">
+<content.unit id="v9372388">
+<para id="v9372389" language="en_ww" forreview="yes">Step 1: Is the device set up correctly?<index.marker><primary>problem solving</primary><secondary.term><secondary>device setup</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28899560" entity.id="92839927"><list id="v9372390" bullet.type="circle"><list.item id="v9372391">
+<content.unit id="v9372392">
+<para id="v9372393" language="en_ww" forreview="yes">Is the device plugged into a power outlet that is known to work?</para>
+</content.unit>
+</list.item><list.item id="v9372394">
+<content.unit id="v9372395">
+<para id="v9372396" language="en_ww">Is the on/off switch in the on position?</para>
+</content.unit>
+</list.item><list.item id="v9372397">
+<content.unit id="v9372398">
+<para id="v9372399" language="en_ww" forreview="yes">Is the print cartridge properly installed? See <xref idref="v77644110"/>.</para>
+</content.unit>
+</list.item><list.item id="v9372400">
+<content.unit id="v9372401">
+<para id="v9372402" language="en_ww" forreview="yes">Is paper properly loaded in the input tray? See <xref idref="PT0230"/>.</para>
+</content.unit>
+</list.item></list><table id="v9372403" s-topic="no-cks" indent="yes"><tgroup id="v9372404" char="." charoff="50" cols="2"><tbody id="v9372405" valign="top"><row id="v9372406"><entry id="v9372407">
+<content.unit id="v9372408">
+<para id="v9372409" language="en_ww">Yes</para>
+</content.unit>
+</entry><entry id="v9372410">
+<content.unit id="v9372411">
+<para id="v9372412" language="en_ww" forreview="yes">If you answered yes to the questions above, go to <xref idref="PBS0030"/></para>
+</content.unit>
+</entry></row><row id="v9372413"><entry id="v9372414">
+<content.unit id="v9372415">
+<para id="v9372416" language="en_ww">No</para>
+</content.unit>
+</entry><entry id="v9372417">
+<content.unit id="v9372418">
+<para id="v9372419" language="en_ww" forreview="yes">If the device will not turn on, <xref idref="PBS0080"/>.</para>
+</content.unit>
+</entry></row></tbody></tgroup></table></section.body></section><break id="v28899839" entity.id="92840230"/><section id="PBS0030" entity.id="92840231" s-topic="no-cks"><title id="v9372420" entity.id="92840232">
+<content.unit id="v9372421">
+<para id="v9372422" language="en_ww">Step 2: Is the Ready light on?<index.marker><primary>problem solving</primary><secondary.term><secondary>Ready light</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28899875" entity.id="92840269">
+<content.unit id="v9372423">
+<para id="v9372424" language="en_ww">Verify that the Ready light (1) is illuminated on the control panel.</para>
+</content.unit>
+<figure id="v9372425"><graphic.group id="v28899910"><graphic id="v9372426"><graphic.object id="v28899912" language="ww" html.file.loc="../graphics/online/control_panel6.gif" print.file.loc="../graphics/print/control_panel6.eps"/><alternate.description id="v9372427">
+<content.unit id="v9372428">
+<para id="v9372429" language="en_ww">light pattern for "ready"</para>
+</content.unit>
+</alternate.description></graphic></graphic.group></figure><table id="v9372433" s-topic="no-cks" indent="yes"><tgroup id="v9372434" char="." charoff="50" cols="2"><tbody id="v9372435" valign="top"><row id="v9372436"><entry id="v9372437">
+<content.unit id="v9372438">
+<para id="v9372439" language="en_ww">Yes</para>
+</content.unit>
+</entry><entry id="v9372440">
+<content.unit id="v9372441">
+<para id="v9372442" language="en_ww" forreview="yes">Go to <xref idref="PBS0040"/></para>
+</content.unit>
+</entry></row><row id="v9372443"><entry id="v9372444">
+<content.unit id="v9372445">
+<para id="v9372446" language="en_ww">No</para>
+</content.unit>
+</entry><entry id="v9372447">
+<content.unit id="v9372448">
+<para id="v9372449" language="en_ww" forreview="yes">If the control panel lights do not look like the picture above, see <xref idref="PBS0090"/>.</para>
+</content.unit>
+<content.unit id="v9372450">
+<para id="v9372451" language="en_ww" forreview="yes">If you are unable to resolve the problem, <xref idref="PBS0080"/>.</para>
+</content.unit>
+</entry></row></tbody></tgroup></table></section.body></section><break id="v28900155" entity.id="92840536" ar_ww="yes" hu_ww="yes" lv_ww="yes"/><section id="PBS0040" entity.id="92840537" s-topic="no-cks"><title id="v9372452" entity.id="92840538">
+<content.unit id="v9372453">
+<para id="v9372454" language="en_ww" forreview="yes">Step 3: Can you print a configuration page?<index.marker><primary>problem solving</primary><secondary.term><secondary>demo page</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28900191" entity.id="92840575">
+<content.unit id="v9372455">
+<para id="v9372456" language="en_ww" forreview="yes">To print a configuration page, do one of the following:</para>
+</content.unit>
+<list id="v98603442"><list.item id="v98603443">
+<content.unit id="v98603444">
+<para id="v98603445" language="en_ww" forreview="yes">Press the Go button when the device Ready light is on and no other jobs are printing (<variable.varref variable.name="product.name.7"/> only).</para>
+</content.unit>
+</list.item><list.item id="v98603446">
+<content.unit id="v98603447">
+<para id="v98603448" language="en_ww" forreview="yes">Select it from the <ui.element>Print Information Pages</ui.element> drop-down on the <ui.element>Services</ui.element> tab in <ui.message>Printer Preferences</ui.message>.</para>
+</content.unit>
+</list.item></list><table id="v9372457" s-topic="no-cks" indent="yes"><tgroup id="v9372458" char="." charoff="50" cols="2"><tbody id="v9372459" valign="top"><row id="v9372460"><entry id="v9372461">
+<content.unit id="v9372462">
+<para id="v9372463" language="en_ww">Yes</para>
+</content.unit>
+</entry><entry id="v9372464">
+<content.unit id="v9372465">
+<para id="v9372466" language="en_ww" forreview="yes">If the configuration page printed, go to <xref idref="PBS0050"/></para>
+</content.unit>
+</entry></row><row id="v9372467"><entry id="v9372468">
+<content.unit id="v9372469">
+<para id="v9372470" language="en_ww">No</para>
+</content.unit>
+</entry><entry id="v9372471">
+<content.unit id="v9372472">
+<para id="v9372473" language="en_ww" forreview="yes">If no paper came out, see <xref idref="v2995748"/>.</para>
+</content.unit>
+<content.unit id="v9372474">
+<para id="v9372475" language="en_ww" forreview="yes">If you are unable to resolve the problem, <xref idref="PBS0080"/>.</para>
+</content.unit>
+</entry></row></tbody></tgroup></table></section.body></section><break id="v28900399" entity.id="92840801"/><section id="PBS0050" entity.id="92840802" s-topic="no-cks"><title id="v9372476" entity.id="92840803">
+<content.unit id="v9372477">
+<para id="v9372478" language="en_ww">Step 4: Is the print quality acceptable?<index.marker><primary>problem solving</primary><secondary.term><secondary>print quality</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28900435" entity.id="92840840"><table id="v9372479" s-topic="no-cks" indent="yes"><tgroup id="v9372480" char="." charoff="50" cols="2"><tbody id="v9372481" valign="top"><row id="v9372482"><entry id="v9372483">
+<content.unit id="v9372484">
+<para id="v9372485" language="en_ww">Yes</para>
+</content.unit>
+</entry><entry id="v9372486">
+<content.unit id="v9372487">
+<para id="v9372488" language="en_ww" forreview="yes">If the print quality is acceptable, go to <xref idref="PBS0060"/></para>
+</content.unit>
+</entry></row><row id="v9372489"><entry id="v9372490">
+<content.unit id="v9372491">
+<para id="v9372492" language="en_ww">No</para>
+</content.unit>
+</entry><entry id="v9372493">
+<content.unit id="v9372494">
+<para id="v9372495" language="en_ww" forreview="yes">If the print quality is poor, see <xref idref="PBS0340"/>.</para>
+</content.unit>
+<content.unit id="v9372496">
+<para id="v9372497" language="en_ww" forreview="yes">Verify that the print settings are correct for the media you are using. See <xref idref="v74303828"/> for information on adjusting the settings for various types of media.</para>
+</content.unit>
+<content.unit id="v9372498">
+<para id="v9372499" language="en_ww" forreview="yes">If you are unable to resolve the problem, <xref idref="PBS0080"/>.</para>
+</content.unit>
+</entry></row></tbody></tgroup></table></section.body></section><break id="v28900643" entity.id="92841073"/><section id="PBS0060" entity.id="92841074" s-topic="no-cks"><title id="v9372500" entity.id="92841075">
+<content.unit id="v9372501">
+<para id="v9372502" language="en_ww" forreview="yes">Step 5: Is the device communicating with the computer?<index.marker><primary>problem solving</primary><secondary.term><secondary>device-computer communication</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28900679" entity.id="92841112">
+<content.unit id="v9372503">
+<para id="v9372504" language="en_ww">Try printing a document from a software application.</para>
+</content.unit>
+<table id="v9372505" s-topic="no-cks" indent="yes"><tgroup id="v9372506" char="." charoff="50" cols="2"><tbody id="v9372507" valign="top"><row id="v9372508"><entry id="v9372509">
+<content.unit id="v9372510">
+<para id="v9372511" language="en_ww">Yes</para>
+</content.unit>
+</entry><entry id="v9372512">
+<content.unit id="v9372513">
+<para id="v9372514" language="en_ww" forreview="yes">If the document prints, go to <xref idref="PBS0070"/></para>
+</content.unit>
+</entry></row><row id="v9372515"><entry id="v9372516">
+<content.unit id="v9372517">
+<para id="v9372518" language="en_ww">No</para>
+</content.unit>
+</entry><entry id="v9372519">
+<content.unit id="v9372520">
+<para id="v9372521" language="en_ww" forreview="yes">If the document does not print, see <xref idref="PBS0330"/>.</para>
+</content.unit>
+<content.unit id="v9372522">
+<para id="v9372523" language="en_ww" forreview="yes">If you are using a Macintosh computer, see <xref idref="v40883130"/>.</para>
+</content.unit>
+<content.unit id="v9372526">
+<para id="v9372527" language="en_ww" forreview="yes">If you are unable to resolve the problem, <xref idref="PBS0080"/>.</para>
+</content.unit>
+</entry></row></tbody></tgroup></table></section.body></section><break id="v28900953" entity.id="92841410" hu_ww="yes" lv_ww="yes"/><section id="PBS0070" entity.id="92841411" s-topic="no-cks"><title id="v9372528" entity.id="92841412">
+<content.unit id="v9372529">
+<para id="v9372530" language="en_ww">Step 6: Does the printed page look like you expected?<index.marker><primary>problem solving</primary><secondary.term><secondary>printed page and expectations</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28900989" entity.id="92841449"><table id="v9372531" s-topic="no-cks" indent="yes"><tgroup id="v9372532" char="." charoff="50" cols="2"><tbody id="v9372533" valign="top"><row id="v9372534"><entry id="v9372535">
+<content.unit id="v9372536">
+<para id="v9372537" language="en_ww">Yes</para>
+</content.unit>
+</entry><entry id="v9372538">
+<content.unit id="v9372539">
+<para id="v9372540" language="en_ww" forreview="yes">The problem should be resolved. If it is not resolved, <xref idref="PBS0280"/>.</para>
+</content.unit>
+</entry></row><row id="v9372541"><entry id="v9372542">
+<content.unit id="v9372543">
+<para id="v9372544" language="en_ww">No</para>
+</content.unit>
+</entry><entry id="v9372545">
+<content.unit id="v9372548">
+<para id="v9372549" language="en_ww" forreview="yes">If you are unable to resolve the problem, <xref idref="PBS0080"/>.</para>
+</content.unit>
+</entry></row></tbody></tgroup></table></section.body></section><break id="v28901164" entity.id="92841639"/><section id="PBS0080" entity.id="92841640" s-topic="no-cks"><title id="v9372550" entity.id="92841641">
+<content.unit id="v9372551">
+<para id="v9372552" language="en_ww">Contact HP support<index.marker><primary>problem solving</primary><secondary.term><secondary>contacting HP support</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28901200" entity.id="92841678"><list id="v9372553" bullet.type="circle"><list.item id="v9372554">
+<content.unit id="v9372555">
+<para id="v9372556" language="en_ww" forreview="yes">In the United States, see <variable.varref variable.name="support.url.a"/> for the <variable.varref variable.name="product.name.6"/> or <variable.varref variable.name="support.url.b"/> for the <variable.varref variable.name="product.name.7"/>.</para>
+</content.unit>
+</list.item><list.item id="v9372557">
+<content.unit id="v9372558">
+<para id="v9372559" language="en_ww" forreview="yes">In other locations, see <url address="http://www.hp.com/"/>.</para>
+</content.unit>
+</list.item></list></section.body></section></section><break id="v28901270" entity.id="92841754"/><section id="PBS0090" entity.id="92841755" s-topic="no-cks"><title id="v9372560" entity.id="92841756">
+<content.unit id="v9372561">
+<para id="v9372562" language="en_ww">Status-light patterns<index.marker><primary>light patterns</primary></index.marker><index.marker><primary>status-light patterns</primary></index.marker><index.marker><primary>control panel</primary><secondary.term><secondary>status-light patterns</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28901306" entity.id="92841793"><figure id="v9372563"><graphic.group id="v28901308"><graphic id="v9372564"><graphic.object id="v28901310" language="ww" html.file.loc="../graphics/online/control_panel7.gif" print.file.loc="../graphics/print/control_panel7.eps"/><alternate.description id="v9372565">
+<content.unit id="v9372566">
+<para id="v9372567" language="en_ww">location of control panel</para>
+</content.unit>
+</alternate.description></graphic></graphic.group></figure><table id="PBS0091" s-topic="no-cks" indent="yes"><title id="v9372568">
+<content.unit id="v9372569">
+<para id="v9372570" language="en_ww">Status-light legend</para>
+</content.unit>
+</title><tgroup id="v9372571" char="." charoff="50" cols="2"><tbody id="v9372572" valign="top"><row id="v9372573"><entry id="v9372574">
+<content.unit id="v9372575">
+<para id="v9372576" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_light_off.gif" print.file.loc="../graphics/print/dl_light_off.eps"/><alternate.description.inline>light off</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9372577">
+<content.unit id="v9372578">
+<para id="v9372579" language="en_ww">Symbol for "light off"</para>
+</content.unit>
+</entry></row><row id="v9372580"><entry id="v9372581">
+<content.unit id="v9372582">
+<para id="v9372583" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_light_on.gif" print.file.loc="../graphics/print/dl_light_on.eps"/><alternate.description.inline>light on</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9372584">
+<content.unit id="v9372585">
+<para id="v9372586" language="en_ww">Symbol for "light on"</para>
+</content.unit>
+</entry></row><row id="v9372587"><entry id="v9372588">
+<content.unit id="v9372589">
+<para id="v9372590" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_light_blinking.gif" print.file.loc="../graphics/print/dl_light_blinking.eps"/><alternate.description.inline>light blinking</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9372591">
+<content.unit id="v9372592">
+<para id="v9372593" language="en_ww">Symbol for "light blinking"</para>
+</content.unit>
+</entry></row></tbody></tgroup></table><table id="PBS0092" s-topic="no-cks" indent="yes"><title id="v9372594">
+<content.unit id="v9372595">
+<para id="v9372596" language="en_ww">Control-panel light messages</para>
+</content.unit>
+</title><tgroup id="v9372597" char="." charoff="50" cols="4"><colspec id="v75374880" colwidth="0.99*"/><colspec id="v96603701" colname="COLSPEC0" colwidth="0.99*"/><colspec id="v75374881" colwidth="1.01*"/><colspec id="v75374882" colwidth="1.00*"/><thead id="v9372598" valign="bottom"><row id="v9372599"><entry id="v9372600">
+<content.unit id="v9372601">
+<para id="v9372602" language="en_ww" forreview="yes"><variable.varref variable.name="product.name.6"/> light status</para>
+</content.unit>
+</entry><entry id="v96603702">
+<content.unit id="v96603703">
+<para id="v96603704" language="en_ww" forreview="yes"><variable.varref variable.name="product.name.7"/> light status</para>
+</content.unit>
+</entry><entry id="v9372603">
+<content.unit id="v9372604">
+<para id="v9372605" language="en_ww" forreview="yes">State of the device</para>
+</content.unit>
+</entry><entry id="v9372606">
+<content.unit id="v9372607">
+<para id="v9372608" language="en_ww">Action</para>
+</content.unit>
+</entry></row></thead><tbody id="v9372609" valign="top"><row id="v9372610"><entry id="v9372611">
+<content.unit id="v9372612">
+<para id="v9372613" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/initialize1.gif" print.file.loc="../graphics/print/initialize1.eps"/><alternate.description.inline>light pattern</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v96603705">
+<content.unit id="v96603706">
+<para id="v96603707" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/initialize2.gif" print.file.loc="../graphics/print/initialize2.eps"/></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9372614">
+<content.unit id="v9372615">
+<para id="v9372616" language="en_ww">Initialization/Startup</para>
+</content.unit>
+<content.unit id="v97978080">
+<para id="v97978081" language="en_ww" forreview="yes"><variable.varref variable.name="product.name.6"/>: During Startup, the Go and Ready lights cycle (at the rate of 500 ms) one after another.</para>
+</content.unit>
+<content.unit id="v9372617">
+<para id="v9372618" language="en_ww" forreview="yes"><variable.varref variable.name="product.name.7"/>: While in the Startup state, the Go, Ready, and Attention lights cycle (at the rate of 500 ms) one after another.</para>
+</content.unit>
+<content.unit id="v78642164">
+<para id="v78642165" language="en_ww" forreview="yes">Reconfiguration Initialization: During the device start up, you can request special initialization sequences that reconfigure the device. The lights then cycle as in the Initialization Startup state.</para>
+</content.unit>
+<content.unit id="v78642168">
+<para id="v78642169" language="en_ww">Job Cancel</para>
+</content.unit>
+<content.unit id="v78642170">
+<para id="v78642171" language="en_ww" forreview="yes">After the cancellation process is complete, the device returns to the Ready state.</para>
+</content.unit>
+</entry><entry id="v9372619">
+<content.unit id="v9372620">
+<para id="v9372621" language="en_ww" forreview="yes">During the Initialization and Job Cancel processes, pressing buttons has no effect.</para>
+</content.unit>
+</entry></row><row id="v9372634"><entry id="v9372635">
+<content.unit id="v9372636">
+<para id="v9372637" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/ready1.gif" print.file.loc="../graphics/print/ready1.eps"/><alternate.description.inline>light pattern</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v96603708">
+<content.unit id="v96603709">
+<para id="v96603710" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/ready2.gif" print.file.loc="../graphics/print/ready2.eps"/></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9372638">
+<content.unit id="v9372639">
+<para id="v9372640" language="en_ww">Ready</para>
+</content.unit>
+<content.unit id="v9372641">
+<para id="v9372642" language="en_ww" forreview="yes">The device is ready with no job activity.</para>
+</content.unit>
+</entry><entry id="v9372643">
+<content.unit id="v9372646">
+<para id="v9372647" language="en_ww" forreview="yes">To print a Configuration page, press and release the Go button.</para>
+</content.unit>
+</entry></row><row id="v9372648"><entry id="v9372649">
+<content.unit id="v9372650">
+<para id="v9372651" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/processing1.gif" print.file.loc="../graphics/print/processing1.eps"/><alternate.description.inline>light pattern</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v96603711">
+<content.unit id="v96603712">
+<para id="v96603713" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/processing2.gif" print.file.loc="../graphics/print/processing2.eps"/></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9372652">
+<content.unit id="v9372653">
+<para id="v9372654" language="en_ww">Processing Data</para>
+</content.unit>
+<content.unit id="v9372655">
+<para id="v9372656" language="en_ww" forreview="yes">The device is processing or receiving data.</para>
+</content.unit>
+</entry><entry id="v9372657">
+<content.unit id="v9372658">
+<para id="v9372659" language="en_ww" forreview="yes">To cancel the current job, press the Cancel button.</para>
+</content.unit>
+</entry></row><row id="v9372672"><entry id="v9372673">
+<content.unit id="v9372674">
+<para id="v9372675" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/continual_error1.gif" print.file.loc="../graphics/print/continual_error1.eps"/><alternate.description.inline>light pattern</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v96603714">
+<content.unit id="v96603715">
+<para id="v96603716" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/continual_error2.gif" print.file.loc="../graphics/print/continual_error2.eps"/></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9372676">
+<content.unit id="v9372677">
+<para id="v9372678" language="en_ww">Manual Feed or Continuable Error</para>
+</content.unit>
+<content.unit id="v9372679">
+<para id="v9372680" language="en_ww" forreview="yes">This state occurs in the following circumstances:</para>
+</content.unit>
+<list id="v9372681" bullet.type="circle"><list.item id="v9372682">
+<content.unit id="v9372683">
+<para id="v9372684" language="en_ww">Manual feed</para>
+</content.unit>
+</list.item><list.item id="v9372688">
+<content.unit id="v9372689">
+<para id="v9372690" language="en_ww">General continuable error</para>
+</content.unit>
+</list.item></list></entry><entry id="v9372697">
+<content.unit id="v9372698">
+<para id="v9372699" language="en_ww" forreview="yes">To recover from the error and print the available data, press the Go button.</para>
+</content.unit>
+<content.unit id="v9372700">
+<para id="v9372701" language="en_ww" forreview="yes">If the recovery is successful, the device continues to the Processing Data state and completes the job.</para>
+</content.unit>
+<content.unit id="v9372702">
+<para id="v9372703" language="en_ww" forreview="yes">If the recovery is unsuccessful, the device continues to the Continuable Error state. Try removing any media from the media path and cycling the device power.</para>
+</content.unit>
+</entry></row><row id="v9372704"><entry id="v9372705">
+<content.unit id="v9372706">
+<para id="v9372707" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/jam1.gif" print.file.loc="../graphics/print/jam1.eps"/><alternate.description.inline>light pattern</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v96603717">
+<content.unit id="v96603718">
+<para id="v96603719" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/jam2.gif" print.file.loc="../graphics/print/jam2.eps"/></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9372708">
+<content.unit id="v9372709">
+<para id="v9372710" language="en_ww">Attention</para>
+</content.unit>
+<list id="v97978082"><title id="v98444776">
+<content.unit id="v98444777">
+<para id="v98444778" language="en_ww" forreview="yes"><variable.varref variable.name="product.name.6"/>:</para>
+</content.unit>
+</title><list.item id="v97978083">
+<content.unit id="v97978084">
+<para id="v97978085" language="en_ww" forreview="yes">Print-cartridge door is open</para>
+</content.unit>
+</list.item><list.item id="v97978086">
+<content.unit id="v97978087">
+<para id="v97978088" language="en_ww" forreview="yes">Paper jam</para>
+</content.unit>
+</list.item><list.item id="v97978089">
+<content.unit id="v97978090">
+<para id="v97978091" language="en_ww" forreview="yes">No cartridge installed</para>
+</content.unit>
+</list.item><list.item id="v97978092">
+<content.unit id="v97978093">
+<para id="v97978094" language="en_ww" forreview="yes">Paper out</para>
+</content.unit>
+</list.item></list><list id="v98444779"><title id="v98444780">
+<content.unit id="v98444781">
+<para id="v98444782" language="en_ww" forreview="yes"><variable.varref variable.name="product.name.7"/>:</para>
+</content.unit>
+</title><list.item id="v98444783">
+<content.unit id="v98444784">
+<para id="v98444785" language="en_ww" forreview="yes">Print-cartridge door is open</para>
+</content.unit>
+</list.item><list.item id="v132331915">
+<content.unit id="v132331916">
+<para id="v132331917" language="en_ww" forreview="yes">Paper jam</para>
+</content.unit>
+</list.item><list.item id="v132331918">
+<content.unit id="v132331919">
+<para id="v132331920" language="en_ww" forreview="yes">Paper out</para>
+</content.unit>
+</list.item></list></entry><entry id="v9372726">
+<content.unit id="v9372727">
+<para id="v9372728" language="en_ww" forreview="yes">Close the print-cartridge door, remove the paper jam, install the cartridge, or add paper.</para>
+</content.unit>
+</entry></row><row id="v9372733"><entry id="v9372734">
+<content.unit id="v9372735">
+<para id="v9372736" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/fatal1.gif" print.file.loc="../graphics/print/fatal1.eps"/><alternate.description.inline>light pattern</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v96603722">
+<content.unit id="v96603723">
+<para id="v96603724" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/fatal2.gif" print.file.loc="../graphics/print/fatal2.eps"/></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9372737">
+<content.unit id="v9372738">
+<para id="v9372739" language="en_ww">Fatal Error</para>
+</content.unit>
+<content.unit id="v97978095">
+<para id="v97978096" language="en_ww" forreview="yes">The device has encountered a non-recoverable error.</para>
+</content.unit>
+</entry><entry id="v9372740"><list id="v9372741" bullet.type="circle"><list.item id="v9372742">
+<content.unit id="v9372743">
+<para id="v9372744" language="en_ww" forreview="yes">Turn off the device, wait 10 seconds, and turn on the device.</para>
+</content.unit>
+</list.item><list.item id="v9372745">
+<content.unit id="v9372746">
+<para id="v9372747" language="en_ww" forreview="yes">If you cannot resolve the problem, see <xref idref="v56381991"/>.</para>
+</content.unit>
+</list.item></list></entry></row><row id="v9372772"><entry id="v9372773"/><entry id="v96603728">
+<content.unit id="v96603729">
+<para id="v96603730" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/toner_low2.gif" print.file.loc="../graphics/print/toner_low2.eps"/></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9372776">
+<content.unit id="v9372777">
+<para id="v9372778" language="en_ww">Toner Low</para>
+</content.unit>
+<content.unit id="v9372779">
+<para id="v9372780" language="en_ww" forreview="yes">The Go, Ready, and Attention lights act independently of the Toner Low state.</para>
+</content.unit>
+</entry><entry id="v9372781">
+<content.unit id="v9372782">
+<para id="v9372783" language="en_ww" forreview="yes">Order a new print cartridge and have it ready. See <xref idref="PA0010"/>.</para>
+</content.unit>
+</entry></row><row id="v9372784"><entry id="v9372785"/><entry id="v96603731">
+<content.unit id="v96603732">
+<para id="v96603733" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/toner_missing2.gif" print.file.loc="../graphics/print/toner_missing2.eps"/></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9372788">
+<content.unit id="v9372789">
+<para id="v9372790" language="en_ww">Toner Missing</para>
+</content.unit>
+<content.unit id="v9372791">
+<para id="v9372792" language="en_ww" forreview="yes">The print cartridge has been removed from the device.</para>
+</content.unit>
+</entry><entry id="v9372793">
+<content.unit id="v9372794">
+<para id="v9372795" language="en_ww" forreview="yes">Reinsert the print cartridge in the device.</para>
+</content.unit>
+</entry></row></tbody></tgroup></table></section.body></section><break id="v28926510" entity.id="92857008"/><section id="PBS0480" entity.id="92853771" s-topic="no-cks"><title id="v9373811" entity.id="92853772">
+<content.unit id="v9373812">
+<para id="v9373813" language="en_ww">Clearing jams<index.marker><primary>clearing jams</primary></index.marker><index.marker><primary>jams, clearing</primary></index.marker><index.marker><primary>media</primary><secondary.term><secondary>clearing jams</secondary></secondary.term></index.marker><index.marker><primary>media</primary><secondary.term><secondary>clearing jams</secondary></secondary.term></index.marker><index.marker><primary>removing a jammed page</primary></index.marker></para>
+</content.unit>
+</title><overview id="v9373814" entity.id="92853809">
+<content.unit id="v9373815">
+<para id="v9373816" language="en_ww" forreview="yes">Occasionally, media becomes jammed during a print job. You are notified through the control panel lights.</para>
+</content.unit>
+<content.unit id="v9373817">
+<para id="v9373818" language="en_ww" forreview="yes">The following are some of the causes of jams:</para>
+</content.unit>
+<list id="v9373819" bullet.type="circle"><list.item id="v9373820">
+<content.unit id="v9373821">
+<para id="v9373822" language="en_ww" forreview="yes">The input trays are loaded incorrectly or are too full.</para>
+</content.unit>
+<note id="v9373823">
+<content.unit id="v9373824">
+<para id="v9373825" language="en_ww" forreview="yes">When you add new media, always remove all of the media from the input tray and straighten the entire stack. This helps prevent multiple feeds and reduces media jams.</para>
+</content.unit>
+</note></list.item><list.item id="v9373826">
+<content.unit id="v9373827">
+<para id="v9373828" language="en_ww" forreview="yes">The media does not meet HP specifications.</para>
+</content.unit>
+</list.item><list.item id="v9373829">
+<content.unit id="v9373830">
+<para id="v9373831" language="en_ww" forreview="yes">The device might need to be cleaned to remove paper dust and other particles from the paper path.</para>
+</content.unit>
+</list.item></list>
+<content.unit id="v9373832">
+<para id="v9373833" language="en_ww" forreview="yes">Loose toner might remain in the device after a media jam. This toner clears up after a few sheets print.</para>
+</content.unit>
+<caution id="v9373834">
+<content.unit id="v9373835">
+<para id="v9373836" language="en_ww" forreview="yes">If you get any toner on your clothes, wash them in cold water. Hot water will permanently set the toner into the fabric.</para>
+</content.unit>
+</caution></overview><break id="v96603740" entity.id="96603740"/><section id="v96603741" entity.id="96603741"><title id="v96603742" entity.id="96603742">
+<content.unit id="v96603743">
+<para id="v96603744" language="en_ww" forreview="yes">Typical media jam locations</para>
+</content.unit>
+</title><section.body id="v96603745" entity.id="96603745"><list id="v96603746"><list.item id="v96603747">
+<content.unit id="v96603748">
+<para id="v96603749" language="en_ww" forreview="yes">Print cartridge area: See <xref idref="removing.a.jammed.page"/>.</para>
+</content.unit>
+</list.item><list.item id="v96603750">
+<content.unit id="v96603751">
+<para id="v96603752" language="en_ww" forreview="yes">Input tray areas: If the page is still sticking out of the input tray, gently try to remove it from the input tray without tearing the page. If you feel resistance, see <xref idref="removing.a.jammed.page"/>.</para>
+</content.unit>
+</list.item><list.item id="v96603753">
+<content.unit id="v96603754">
+<para id="v96603755" language="en_ww" forreview="yes">Output path: If the page is sticking out of the output bin, see <xref idref="removing.a.jammed.page"/>.</para>
+</content.unit>
+</list.item></list><note id="v96603756">
+<content.unit id="v96603757">
+<para id="v96603758" language="en_ww" forreview="yes">Loose toner might remain in the device after a media jam. This toner clears up after a few sheets are printed.</para>
+</content.unit>
+</note></section.body></section><break id="v96603759" entity.id="96603759"/><section id="removing.a.jammed.page" entity.id="96603760"><title id="v96603761" entity.id="96603761">
+<content.unit id="v96603762">
+<para id="v96603763" language="en_ww" forreview="yes">Removing a jammed page</para>
+</content.unit>
+</title><section.body id="v96603764" entity.id="96603764"><caution id="v96603765">
+<content.unit id="v96603766">
+<para id="v96603767" language="en_ww" forreview="yes">Media jams might result in loose toner on the page. If you get any toner on your clothes, wash them in cold water. Hot water will permanently set the toner into the fabric.</para>
+</content.unit>
+</caution><task id="v28923788"><title id="v97978097">
+<content.unit id="v9373842">
+<para id="v9373843" language="en_ww" forreview="yes">To clear a jam in the print-cartridge area</para>
+</content.unit>
+</title><task.intro id="v28923823"><caution id="v9373844">
+<content.unit id="v9373845">
+<para id="v9373846" language="en_ww" forreview="yes">Do not use sharp objects, such as tweezers or needle-nose pliers, to remove jams. Damage they cause is not covered by the warranty.</para>
+</content.unit>
+</caution></task.intro><step.group id="v28923891"><step id="v9373847"><step.body id="v28923893">
+<content.unit id="v9373848">
+<para id="v9373849" language="en_ww" forreview="yes">Open the print-cartridge door, and then remove the print cartridge from the device.</para>
+</content.unit>
+<figure id="v9373850"><graphic.group id="v28923928"><graphic id="v9373851"><graphic.object id="v28923930" language="ww" html.file.loc="../graphics/online/remove_cartridge.gif" print.file.loc="../graphics/print/remove_cartridge.eps"/><alternate.description id="v9373852">
+<content.unit id="v9373853">
+<para id="v9373854" language="en_ww" forreview="yes">removing print cartridge</para>
+</content.unit>
+</alternate.description></graphic></graphic.group></figure><caution id="v9373855">
+<content.unit id="v9373856">
+<para id="v9373857" language="en_ww" forreview="yes">To prevent damage to the print cartridge, minimize its exposure to direct light.</para>
+</content.unit>
+</caution></step.body></step><step id="v9373874"><step.body id="v28924146">
+<content.unit id="v9373875">
+<para id="v9373876" language="en_ww" forreview="yes">With both hands, grasp the side of the media that is most visible (this includes the middle), and carefully pull it free from the device.</para>
+</content.unit>
+<figure id="v9373877"><graphic.group id="v28924181"><graphic id="v9373878"><graphic.object id="v28924183" language="ww" html.file.loc="../graphics/online/remove_jam1.gif" print.file.loc="../graphics/print/remove_jam1.eps"/><alternate.description id="v9373879">
+<content.unit id="v9373880">
+<para id="v9373881" language="en_ww" forreview="yes">removing jammed media</para>
+</content.unit>
+</alternate.description></graphic></graphic.group></figure></step.body></step><step id="v9373882"><step.body id="v28924219">
+<content.unit id="v9373883">
+<para id="v9373884" language="en_ww" forreview="yes">Replace the print cartridge, and close the print-cartridge door.</para>
+</content.unit>
+<figure id="v9373885"><graphic.group id="v28924254"><graphic id="v9373886"><graphic.object id="v28924256" language="ww" html.file.loc="../graphics/online/replace_cartridge.gif" print.file.loc="../graphics/print/replace_cartridge.eps"/><alternate.description id="v9373887">
+<content.unit id="v9373888">
+<para id="v9373889" language="en_ww" forreview="yes">reinstalling the print cartridge</para>
+</content.unit>
+</alternate.description></graphic></graphic.group></figure><note id="v96603821">
+<content.unit id="v96603822">
+<para id="v96603823" language="en_ww" forreview="yes">When you add new media, remove all the media from the input tray and straighten the entire stack.</para>
+</content.unit>
+</note></step.body></step></step.group></task></section.body></section></section><break id="v28923442" entity.id="92853770"/><section id="PBS0340" entity.id="92850952" s-topic="no-cks"><title id="v9373514" entity.id="92850953">
+<content.unit id="v9373515">
+<para id="v9373516" language="en_ww">Improve print quality<index.marker><primary>improving print quality</primary></index.marker></para>
+</content.unit>
+</title><overview id="v9373517" entity.id="92850990">
+<content.unit id="v9373518">
+<para id="v9373519" language="en_ww">This section provides information about identifying and correcting print defects.</para>
+</content.unit>
+<note id="v80430726">
+<content.unit id="v80430727">
+<para id="v80430728" language="en_ww">If these steps do not correct the problem, contact an HP-authorized dealer or service representative.</para>
+</content.unit>
+</note></overview><break id="v28920880" entity.id="92851064"/><section id="PBS0350" entity.id="92851065" s-topic="no-cks"><title id="v9373520" entity.id="92851221">
+<content.unit id="v9373521">
+<para id="v9373522" language="en_ww">Light print or faded<index.marker><primary>print quality</primary><secondary.term><secondary>light or faded print</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>light or faded print</secondary></secondary.term></index.marker><index.marker><primary>toner</primary><secondary.term><secondary>low</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28920916" entity.id="92851066"><table id="v9373523" s-topic="no-cks" indent="yes"><tgroup id="v9373524" align="left" char="." charoff="50" cols="2"><tbody id="v9373525" valign="top"><row id="v9373526"><entry id="v9373527">
+<content.unit id="v9373528">
+<para id="v9373529" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_vert_smear.gif" print.file.loc="../graphics/print/dl_vert_smear.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373530"><list id="v9373531" bullet.type="circle"><list.item id="v9373532">
+<content.unit id="v9373533">
+<para id="v9373534" language="en_ww">The print cartridge is nearing end of life.</para>
+</content.unit>
+</list.item><list.item id="v9373535">
+<content.unit id="v9373536">
+<para id="v9373537" language="en_ww" forreview="yes">The media might not meet Hewlett-Packard&apos;s media specifications (for example, the media is too moist or too rough).</para>
+</content.unit>
+</list.item><list.item id="v9373538">
+<content.unit id="v9373539">
+<para id="v9373540" language="en_ww" forreview="yes">If the whole page is light, the print density adjustment is too light or EconoMode might be turned on. Adjust the print density, and disable EconoMode in the printer Properties.</para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section><break id="v28921059" entity.id="92851258"/><section id="PBS0360" entity.id="92851259" s-topic="no-cks"><title id="v9373541" entity.id="92851260">
+<content.unit id="v9373542">
+<para id="v9373543" language="en_ww">Toner specks<index.marker><primary>print quality</primary><secondary.term><secondary>toner specks</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>toner specks</secondary></secondary.term></index.marker><index.marker><primary>toner</primary><secondary.term><secondary>specks</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28921095" entity.id="92851297"><table id="v9373544" s-topic="no-cks" indent="yes"><tgroup id="v9373545" align="left" char="." charoff="50" cols="2"><tbody id="v9373546" valign="top"><row id="v9373547"><entry id="v9373548">
+<content.unit id="v9373549">
+<para id="v9373550" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_specks.gif" print.file.loc="../graphics/print/dl_specks.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373551"><list id="v9373552" bullet.type="circle"><list.item id="v9373553">
+<content.unit id="v9373554">
+<para id="v9373555" language="en_ww" forreview="yes">The media might not meet Hewlett-Packard&apos;s media specifications (for example, the media is too moist or too rough).</para>
+</content.unit>
+</list.item><list.item id="v9373556">
+<content.unit id="v9373557">
+<para id="v9373558" language="en_ww" forreview="yes">The device might need to be cleaned. See <xref idref="MNT0010"/></para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section><break id="v28921204" entity.id="92851415"/><section id="PBS0370" entity.id="92851416" s-topic="no-cks"><title id="v9373559" entity.id="92851417">
+<content.unit id="v9373560">
+<para id="v9373561" language="en_ww">Dropouts<index.marker><primary>print quality</primary><secondary.term><secondary>dropouts</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>dropouts</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28921240" entity.id="92851454"><table id="v9373562" s-topic="no-cks" indent="yes"><tgroup id="v9373563" align="left" char="." charoff="50" cols="2"><tbody id="v9373564" valign="top"><row id="v9373565"><entry id="v9373566">
+<content.unit id="v9373567">
+<para id="v9373568" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_dropout.gif" print.file.loc="../graphics/print/dl_dropout.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373569"><list id="v9373570" bullet.type="circle"><list.item id="v9373571">
+<content.unit id="v9373572">
+<para id="v9373573" language="en_ww">A single sheet of media might be defective. Try reprinting the job.</para>
+</content.unit>
+</list.item><list.item id="v9373574">
+<content.unit id="v9373575">
+<para id="v9373576" language="en_ww" forreview="yes">The media moisture content is uneven or the media has moist spots on its surface. Try printing with new media.</para>
+</content.unit>
+</list.item><list.item id="v9373577">
+<content.unit id="v9373578">
+<para id="v9373579" language="en_ww">The media lot is bad. The manufacturing processes can cause some areas to reject toner. Try a different type or brand of media.</para>
+</content.unit>
+</list.item><list.item id="v9373580">
+<content.unit id="v9373581">
+<para id="v9373582" language="en_ww" forreview="yes">The print cartridge might be defective.</para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section><break id="v28921451" entity.id="92851646"/><section id="PBS0380" entity.id="92851647" s-topic="no-cks"><title id="v9373586" entity.id="92851648">
+<content.unit id="v9373587">
+<para id="v9373588" language="en_ww">Vertical lines<index.marker><primary>print quality</primary><secondary.term><secondary>vertical lines</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>vertical lines</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28921487" entity.id="92851685"><table id="v9373589" s-topic="no-cks" indent="yes"><tgroup id="v9373590" align="left" char="." charoff="50" cols="2"><tbody id="v9373591" valign="top"><row id="v9373592"><entry id="v9373593">
+<content.unit id="v9373594">
+<para id="v9373595" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_vert_lines.gif" print.file.loc="../graphics/print/dl_vert_lines.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373596">
+<content.unit id="v9373597">
+<para id="v9373598" language="en_ww" forreview="yes">The photosensitive drum inside the print cartridge has probably been scratched. Install a new HP print cartridge. See <xref idref="v77644110"/>.</para>
+</content.unit>
+</entry></row></tbody></tgroup></table></section.body></section><break id="v28921560" entity.id="92851764"/><section id="PBS0390" entity.id="92851765" s-topic="no-cks"><title id="v9373599" entity.id="92851766">
+<content.unit id="v9373600">
+<para id="v9373601" language="en_ww">Gray background<index.marker><primary>print quality</primary><secondary.term><secondary>gray background</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>gray background</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28921596" entity.id="92851803"><table id="v9373602" s-topic="no-cks" indent="yes"><tgroup id="v9373603" align="left" char="." charoff="50" cols="2"><tbody id="v9373604" valign="top"><row id="v9373605"><entry id="v9373606">
+<content.unit id="v9373607">
+<para id="v9373608" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_gray.gif" print.file.loc="../graphics/print/dl_gray.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373609"><list id="v9373610" bullet.type="circle"><list.item id="v9373611">
+<content.unit id="v9373612">
+<para id="v9373613" language="en_ww">Make sure that tray 1 is in place.</para>
+</content.unit>
+</list.item><list.item id="v9373614">
+<content.unit id="v9373615">
+<para id="v9373616" language="en_ww" forreview="yes">Decrease the print density setting through the embedded Web server. This decreases the amount of background shading.</para>
+</content.unit>
+</list.item><list.item id="v9373617">
+<content.unit id="v9373618">
+<para id="v9373619" language="en_ww" forreview="yes">Change the media to a lighter basis weight.</para>
+</content.unit>
+</list.item><list.item id="v9373620">
+<content.unit id="v9373621">
+<para id="v9373622" language="en_ww" forreview="yes">Check the device environment. Very dry (low humidity) conditions can increase the amount of background shading.</para>
+</content.unit>
+</list.item><list.item id="v9373623">
+<content.unit id="v9373624">
+<para id="v9373625" language="en_ww" forreview="yes">Install a new HP print cartridge. See <xref idref="v77644110"/>.</para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section><break id="v28921807" entity.id="92852032"/><section id="PBS0400" entity.id="92852033" s-topic="no-cks"><title id="v9373626" entity.id="92852034">
+<content.unit id="v9373627">
+<para id="v9373628" language="en_ww">Toner smear<index.marker><primary>print quality</primary><secondary.term><secondary>toner smear</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>toner smear</secondary></secondary.term></index.marker><index.marker><primary>toner</primary><secondary.term><secondary>smear</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28921843" entity.id="92852071"><table id="v9373629" s-topic="no-cks" indent="yes"><tgroup id="v9373630" align="left" char="." charoff="50" cols="2"><tbody id="v9373631" valign="top"><row id="v9373632"><entry id="v9373633">
+<content.unit id="v9373634">
+<para id="v9373635" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_smear.gif" print.file.loc="../graphics/print/dl_smear.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373636"><list id="v9373637" bullet.type="circle"><list.item id="v9373638">
+<content.unit id="v9373639">
+<para id="v9373640" language="en_ww" forreview="yes">If toner smears appear on the leading edge of the media, the media guides might be dirty. Wipe the media guides with a dry, lint-free cloth</para>
+</content.unit>
+</list.item><list.item id="v9373641">
+<content.unit id="v9373642">
+<para id="v9373643" language="en_ww">Check the media type and quality.</para>
+</content.unit>
+</list.item><list.item id="v9373644">
+<content.unit id="v9373645">
+<para id="v9373646" language="en_ww" forreview="yes">Try installing a new HP print cartridge. See <xref idref="v77644110"/>.</para>
+</content.unit>
+</list.item><list.item id="v9373647">
+<content.unit id="v9373648">
+<para id="v9373649" language="en_ww">The fuser temperature might be too low. In your printer driver, make sure the appropriate media type is selected.</para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section><break id="v28922020" entity.id="92852263"/><section id="PBS0410" entity.id="92852264" s-topic="no-cks"><title id="v9373650" entity.id="92852265">
+<content.unit id="v9373651">
+<para id="v9373652" language="en_ww">Loose toner<index.marker><primary>print quality</primary><secondary.term><secondary>loose toner</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>loose toner</secondary></secondary.term></index.marker><index.marker><primary>toner</primary><secondary.term><secondary>loose toner</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28922056" entity.id="92852302"><table id="v9373653" s-topic="no-cks" indent="yes"><tgroup id="v9373654" align="left" char="." charoff="50" cols="2"><tbody id="v9373655" valign="top"><row id="v9373656"><entry id="v9373657">
+<content.unit id="v9373658">
+<para id="v9373659" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_loose.gif" print.file.loc="../graphics/print/dl_loose.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373660"><list id="v9373661" bullet.type="circle"><list.item id="v9373662">
+<content.unit id="v9373663">
+<para id="v9373664" language="en_ww" forreview="yes">Clean the inside of the device. See <xref idref="MNT0010"/>.</para>
+</content.unit>
+</list.item><list.item id="v9373665">
+<content.unit id="v9373666">
+<para id="v9373667" language="en_ww" forreview="yes">Check the media type and quality. See <xref idref="v74303828"/>.</para>
+</content.unit>
+</list.item><list.item id="v9373668">
+<content.unit id="v9373669">
+<para id="v9373670" language="en_ww" forreview="yes">Try installing a new HP print cartridge. See <xref idref="v77644110"/>].</para>
+</content.unit>
+</list.item><list.item id="v9373671">
+<content.unit id="v9373672">
+<para id="v9373673" language="en_ww">In your printer driver, make sure the appropriate media type is selected.</para>
+</content.unit>
+</list.item><list.item id="v9373674">
+<content.unit id="v9373675">
+<para id="v9373676" language="en_ww" forreview="yes">Plug the device directly into an AC outlet instead of into a power strip or surge protector.</para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section><break id="v28922267" entity.id="92852531"/><section id="PBS0420" entity.id="92852532" s-topic="no-cks"><title id="v9373677" entity.id="92852533">
+<content.unit id="v9373678">
+<para id="v9373679" language="en_ww">Vertical repetitive defects<index.marker><primary>print quality</primary><secondary.term><secondary>vertical repetitive defects</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>vertical repetitive defects</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28922303" entity.id="92852570"><table id="v9373680" s-topic="no-cks" indent="yes"><tgroup id="v9373681" align="left" char="." charoff="50" cols="2"><tbody id="v9373682" valign="top"><row id="v9373683"><entry id="v9373684">
+<content.unit id="v9373685">
+<para id="v9373686" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_vert_reps.gif" print.file.loc="../graphics/print/dl_vert_reps.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373687"><list id="v9373688" bullet.type="circle"><list.item id="v9373689">
+<content.unit id="v9373690">
+<para id="v9373691" language="en_ww" forreview="yes">The print cartridge might be damaged. If a repetitive mark occurs at the same spot on the page, install a new HP print cartridge. See <xref idref="v77644110"/>.</para>
+</content.unit>
+</list.item><list.item id="v9373692">
+<content.unit id="v9373693">
+<para id="v9373694" language="en_ww" forreview="yes">The internal parts might have toner on them. If the defects occur on the back of the page, the problem will probably correct itself after a few more printed pages.</para>
+</content.unit>
+</list.item><list.item id="v9373695">
+<content.unit id="v9373696">
+<para id="v9373697" language="en_ww">In your printer driver, make sure the appropriate media type is selected.</para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section><break id="v28922446" entity.id="92852725"/><section id="PBS0430" entity.id="92852726" s-topic="no-cks"><title id="v9373698" entity.id="92852846">
+<content.unit id="v9373699">
+<para id="v9373700" language="en_ww">Misformed characters<index.marker><primary>print quality</primary><secondary.term><secondary>misformed characters</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>misformed characters</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28922482" entity.id="92852727"><table id="v9373701" s-topic="no-cks" indent="yes"><tgroup id="v9373702" align="left" char="." charoff="50" cols="2"><tbody id="v9373703" valign="top"><row id="v9373704"><entry id="v9373705">
+<content.unit id="v9373706">
+<para id="v9373707" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_misform.gif" print.file.loc="../graphics/print/dl_misform.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373708"><list id="v9373709" bullet.type="circle"><list.item id="v9373710">
+<content.unit id="v9373711">
+<para id="v9373712" language="en_ww" forreview="yes">If characters are improperly formed, producing hollow images, the media stock might be too slick. Try a different media. See <xref idref="v74303828"/>.</para>
+</content.unit>
+</list.item><list.item id="v9373713">
+<content.unit id="v9373714">
+<para id="v9373715" language="en_ww" forreview="yes">If characters are improperly formed, producing a wavy effect, the device might need service. Print a configuration page. If the characters are improperly formed, contact an HP-authorized dealer or service representative. See <xref idref="PBS0080"/>.</para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section><break id="v28922591" entity.id="92852883"/><section id="PBS0440" entity.id="92852884" s-topic="no-cks"><title id="v9373716" entity.id="92852885">
+<content.unit id="v9373717">
+<para id="v9373718" language="en_ww">Page skew<index.marker><primary>print quality</primary><secondary.term><secondary>page skew</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>page skew</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28922627" entity.id="92852922"><table id="v9373719" s-topic="no-cks" indent="yes"><tgroup id="v9373720" align="left" char="." charoff="50" cols="2"><tbody id="v9373721" valign="top"><row id="v9373722"><entry id="v9373723">
+<content.unit id="v9373724">
+<para id="v9373725" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_skew.gif" print.file.loc="../graphics/print/dl_skew.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373726"><list id="v9373727" bullet.type="circle"><list.item id="v9373728">
+<content.unit id="v9373729">
+<para id="v9373730" language="en_ww" forreview="yes">Make sure that the media is loaded correctly and the media guides are not too tight or too loose against the media stack.</para>
+</content.unit>
+</list.item><list.item id="v9373731">
+<content.unit id="v9373732">
+<para id="v9373733" language="en_ww" forreview="yes">The input bin might be too full.</para>
+</content.unit>
+</list.item><list.item id="v9373734">
+<content.unit id="v9373735">
+<para id="v9373736" language="en_ww" forreview="yes">Check the media type and quality.</para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section><break id="v28922770" entity.id="92853077"/><section id="PBS0450" entity.id="92853078" s-topic="no-cks"><title id="v9373737" entity.id="92853079">
+<content.unit id="v9373738">
+<para id="v9373739" language="en_ww">Curl or wave<index.marker><primary>print quality</primary><secondary.term><secondary>curl</secondary></secondary.term></index.marker><index.marker><primary>print quality</primary><secondary.term><secondary>wave</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>curl</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>wave</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28922806" entity.id="92853116"><table id="v9373740" s-topic="no-cks" indent="yes"><tgroup id="v9373741" align="left" char="." charoff="50" cols="2"><tbody id="v9373742" valign="top"><row id="v9373743"><entry id="v9373744">
+<content.unit id="v9373745">
+<para id="v9373746" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_curls.gif" print.file.loc="../graphics/print/dl_curls.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373747"><list id="v9373748" bullet.type="circle"><list.item id="v9373749">
+<content.unit id="v9373750">
+<para id="v9373751" language="en_ww" forreview="yes">Check the media type and quality. Both high temperature and humidity cause media to curl.</para>
+</content.unit>
+</list.item><list.item id="v9373752">
+<content.unit id="v9373753">
+<para id="v9373754" language="en_ww">The media might have been in the input tray too long. Turn over the stack of media in the tray. Also, try rotating the media 180° in the input tray.</para>
+</content.unit>
+</list.item><list.item id="v9373758">
+<content.unit id="v9373759">
+<para id="v9373760" language="en_ww">The fuser temperature might be too high. In your printer driver, make sure the appropriate media type is selected. If the problem persists, select a media type that uses a lower fuser temperature, such as transparencies or light media.</para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section><break id="v28922983" entity.id="92853308"/><section id="PBS0460" entity.id="92853309" s-topic="no-cks"><title id="v9373761" entity.id="92853310">
+<content.unit id="v9373762">
+<para id="v9373763" language="en_ww">Wrinkles or creases<index.marker><primary>print quality</primary><secondary.term><secondary>wrinkles</secondary></secondary.term></index.marker><index.marker><primary>print quality</primary><secondary.term><secondary>creases</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>wrinkles</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>creases</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28923019" entity.id="92853347"><table id="v9373764" s-topic="no-cks" indent="yes"><tgroup id="v9373765" align="left" char="." charoff="50" cols="2"><tbody id="v9373766" valign="top"><row id="v9373767"><entry id="v9373768">
+<content.unit id="v9373769">
+<para id="v9373770" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_crease.gif" print.file.loc="../graphics/print/dl_crease.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373771"><list id="v9373772" bullet.type="circle"><list.item id="v9373773">
+<content.unit id="v9373774">
+<para id="v9373775" language="en_ww" forreview="yes">Make sure that media is loaded properly. See <xref idref="v74303828"/>.</para>
+</content.unit>
+</list.item><list.item id="v9373776">
+<content.unit id="v9373777">
+<para id="v9373778" language="en_ww" forreview="yes">Check the media type and quality.</para>
+</content.unit>
+</list.item><list.item id="v9373782">
+<content.unit id="v9373783">
+<para id="v9373784" language="en_ww">Turn over the stack of media in the tray. Also, try rotating the media 180° in the input tray.</para>
+</content.unit>
+</list.item><list.item id="v9373785">
+<content.unit id="v9373786">
+<para id="v9373787" language="en_ww">For envelopes, this can be caused by air pockets inside the envelope. Remove the envelope, flatten the envelope, and try printing again.</para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section><break id="v28923230" entity.id="92853576"/><section id="PBS0470" entity.id="92853577" s-topic="no-cks"><title id="v9373788" entity.id="92853578">
+<content.unit id="v9373789">
+<para id="v9373790" language="en_ww" forreview="yes">Toner-scatter outline<index.marker><primary>print quality</primary><secondary.term><secondary>toner scatter outline</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>toner scatter outline</secondary></secondary.term></index.marker><index.marker><primary>toner</primary><secondary.term><secondary>scatter outline</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28923266" entity.id="92853615"><table id="v9373791" s-topic="no-cks" indent="yes"><tgroup id="v9373792" align="left" char="." charoff="50" cols="2"><tbody id="v9373793" valign="top"><row id="v9373794"><entry id="v9373795">
+<content.unit id="v9373796">
+<para id="v9373797" language="en_ww" forreview="yes"><graphic.inline><graphic.object.inline html.file.loc="../graphics/online/dl_scatter.gif" print.file.loc="../graphics/print/dl_scatter.eps"/><alternate.description.inline>print quality illustration</alternate.description.inline></graphic.inline></para>
+</content.unit>
+</entry><entry id="v9373798"><list id="v9373799" bullet.type="circle"><list.item id="v9373800">
+<content.unit id="v9373801">
+<para id="v9373802" language="en_ww" forreview="yes">If large amounts of toner have scattered around the characters, the media might be resisting the toner. (A small amount of toner scatter is normal for laser printing.) Try a different media type. See <xref idref="v74303828"/>.</para>
+</content.unit>
+</list.item><list.item id="v9373803">
+<content.unit id="v9373804">
+<para id="v9373805" language="en_ww">Turn over the stack of media in the tray.</para>
+</content.unit>
+</list.item><list.item id="v9373806">
+<content.unit id="v9373807">
+<para id="v9373808" language="en_ww" forreview="yes">Use media designed for laser printers.</para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section></section><break id="v28908290" entity.id="92844703"/><section id="v2995748" entity.id="92847485" s-topic="no-cks"><title id="v2995749" entity.id="92849210">
+<content.unit id="v4240700">
+<para id="v4240701" language="en_ww" forreview="yes">Media problem-solving</para>
+</content.unit>
+</title><section.body id="v78735226" entity.id="92847486">
+<content.unit id="v10027980">
+<para id="v10027981" language="en_ww" forreview="yes">The following problems with media cause print-quality deviations, jamming, or damage to the device.</para>
+</content.unit>
+<table id="v3908399" s-topic="no-cks" indent="yes"><tgroup id="v3908400" char="." charoff="50" cols="3"><thead id="v3908401" valign="bottom"><row id="v3908402" valign="top"><entry id="v3908403" valign="top">
+<content.unit id="v3908404">
+<para id="v3908405" language="en_ww">Problem</para>
+</content.unit>
+</entry><entry id="v3908406">
+<content.unit id="v3908407">
+<para id="v3908408" language="en_ww">Cause</para>
+</content.unit>
+</entry><entry id="v3908409">
+<content.unit id="v3908410">
+<para id="v3908411" language="en_ww">Solution</para>
+</content.unit>
+</entry></row></thead><tbody id="v3908412" valign="top"><row id="v3908413" valign="top"><entry id="v3908414" valign="top">
+<content.unit id="v3908415">
+<para id="v3908416" language="en_ww">Poor print quality or toner adhesion</para>
+</content.unit>
+</entry><entry id="v3908417">
+<content.unit id="v3908418">
+<para id="v3908419" language="en_ww">The paper is too moist, too rough, too heavy or too smooth, or it is embossed or from a faulty paper lot.</para>
+</content.unit>
+</entry><entry id="v3908420">
+<content.unit id="v3908421">
+<para id="v3908422" language="en_ww" forreview="yes">Try another kind of paper, between 100 and 250 Sheffield, with 4% to 6% moisture content.</para>
+</content.unit>
+</entry></row><row id="v3908423" valign="top"><entry id="v3908424" morerows="1" valign="top">
+<content.unit id="v3908425">
+<para id="v3908426" language="en_ww">Dropouts, jamming, or curl</para>
+</content.unit>
+</entry><entry id="v3908427">
+<content.unit id="v3908428">
+<para id="v3908429" language="en_ww">The paper has been stored incorrectly.</para>
+</content.unit>
+</entry><entry id="v3908430">
+<content.unit id="v3908431">
+<para id="v3908432" language="en_ww">Store paper flat in its moisture-proof wrapping.</para>
+</content.unit>
+</entry></row><row id="v3908433" valign="top"><entry id="v3908434" valign="top">
+<content.unit id="v3908435">
+<para id="v3908436" language="en_ww">The paper has variability from one side to the other.</para>
+</content.unit>
+</entry><entry id="v3908437">
+<content.unit id="v3908438">
+<para id="v3908439" language="en_ww">Turn the paper over.</para>
+</content.unit>
+</entry></row><row id="v3908440" valign="top"><entry id="v3908441" morerows="1" valign="top">
+<content.unit id="v3908442">
+<para id="v3908443" language="en_ww">Excessive curl</para>
+</content.unit>
+</entry><entry id="v3908444">
+<content.unit id="v3908445">
+<para id="v3908446" language="en_ww">The paper is too moist, has the wrong grain direction, or is of short-grain construction</para>
+</content.unit>
+</entry><entry id="v3908447">
+<content.unit id="v3908448">
+<para id="v3908449" language="en_ww" forreview="yes">Use long-grain paper.</para>
+</content.unit>
+</entry></row><row id="v3908450" valign="top"><entry id="v3908451" valign="top">
+<content.unit id="v3908452">
+<para id="v3908453" language="en_ww">The paper varies from side-to-side.</para>
+</content.unit>
+</entry><entry id="v3908454">
+<content.unit id="v3908455">
+<para id="v3908456" language="en_ww">Turn the paper over.</para>
+</content.unit>
+</entry></row><row id="v3908457" valign="top"><entry id="v3908458" valign="top">
+<content.unit id="v3908459">
+<para id="v3908460" language="en_ww" forreview="yes">Jamming, damage to device</para>
+</content.unit>
+</entry><entry id="v3908461">
+<content.unit id="v3908462">
+<para id="v3908463" language="en_ww">The paper has cutouts or perforations.</para>
+</content.unit>
+</entry><entry id="v3908464">
+<content.unit id="v3908465">
+<para id="v3908466" language="en_ww">Use paper that is free of cutouts or perforations.</para>
+</content.unit>
+</entry></row><row id="v3908467" valign="top"><entry id="v3908468" morerows="3" valign="top">
+<content.unit id="v3908469">
+<para id="v3908470" language="en_ww">Problems with feeding</para>
+</content.unit>
+</entry><entry id="v3908471">
+<content.unit id="v3908472">
+<para id="v3908473" language="en_ww">The paper has ragged edges.</para>
+</content.unit>
+</entry><entry id="v3908474">
+<content.unit id="v3908475">
+<para id="v3908476" language="en_ww">Use high-quality paper that is made for laser printers.</para>
+</content.unit>
+</entry></row><row id="v3908477" valign="top"><entry id="v3908478" valign="top">
+<content.unit id="v3908479">
+<para id="v3908480" language="en_ww">The paper varies from side-to-side.</para>
+</content.unit>
+</entry><entry id="v3908481">
+<content.unit id="v3908482">
+<para id="v3908483" language="en_ww">Turn the paper over.</para>
+</content.unit>
+</entry></row><row id="v5080686" valign="top"><entry id="v5080687" morerows="1" valign="top">
+<content.unit id="v5080688">
+<para id="v5080689" language="en_ww">The paper is too moist, too rough, too heavy or too smooth, has the wrong grain direction, or is of short-grain construction or it is embossed or from a faulty paper lot.</para>
+</content.unit>
+</entry><entry id="v5080690">
+<content.unit id="v5080691">
+<para id="v5080692" language="en_ww" forreview="yes">Try another kind of paper, between 100 and 250 Sheffield, 4% to 6% moisture content.</para>
+</content.unit>
+</entry></row><row id="v5080693" valign="top"><entry id="v5080694" valign="top">
+<content.unit id="v5080695">
+<para id="v5080696" language="en_ww" forreview="yes">Use long-grain paper.</para>
+</content.unit>
+</entry></row><row id="v12908419" valign="top"><entry id="v12908420" valign="top">
+<content.unit id="v4240707">
+<para id="v4240708" language="en_ww">Print is skewed (crooked).<index.marker><primary>solving</primary><secondary.term><secondary>skewed pages</secondary></secondary.term></index.marker><index.marker><primary>skewed pages</primary></index.marker><index.marker><primary>crooked pages</primary></index.marker><index.marker><primary>pages, skewed</primary></index.marker></para>
+</content.unit>
+</entry><entry id="v12908423">
+<content.unit id="v2995764">
+<para id="v4240710" language="en_ww">The media guides might be incorrectly adjusted.</para>
+</content.unit>
+</entry><entry id="v12908426">
+<content.unit id="v2995766">
+<para id="v4240712" language="en_ww">Remove all media from the input tray, straighten the stack, and then load the media in the input tray again. Adjust the media guides to the width and length of the media that you are using and try printing again.</para>
+</content.unit>
+</entry></row><row id="v12908429" valign="top"><entry id="v12908430" morerows="1" valign="top">
+<content.unit id="v4240715">
+<para id="v4240716" language="en_ww">More than one sheet feeds at one time.<index.marker><primary>solving</primary><secondary.term><secondary>feeding problems</secondary></secondary.term></index.marker><index.marker><primary>feeding problems, solving</primary></index.marker><index.marker><primary>paper input trays</primary><secondary.term><secondary>feeding problems, solving</secondary></secondary.term></index.marker></para>
+</content.unit>
+</entry><entry id="v12908433">
+<content.unit id="v2995779">
+<para id="v4240718" language="en_ww">The media tray might be overloaded.</para>
+</content.unit>
+</entry><entry id="v12908436">
+<content.unit id="v12908437">
+<para id="v12908438" language="en_ww" forreview="yes">Remove some of the media from the tray.</para>
+</content.unit>
+</entry></row><row id="v12908439" valign="top"><entry id="v12908440" valign="top">
+<content.unit id="v3042887">
+<para id="v4240722" language="en_ww">The media might be wrinkled, folded, or damaged.</para>
+</content.unit>
+</entry><entry id="v12908443">
+<content.unit id="v2995787">
+<para id="v4240724" language="en_ww">Verify that the media is not wrinkled, folded, or damaged. Try printing on media from a new or different package.</para>
+</content.unit>
+</entry></row><row id="v12908446" valign="top"><entry id="v12908447" morerows="2" valign="top">
+<content.unit id="v4240727">
+<para id="v4240728" language="en_ww" forreview="yes">The device does not pull media from the media input tray.</para>
+</content.unit>
+</entry><entry id="v12908450">
+<content.unit id="v3042899">
+<para id="v4240730" language="en_ww" forreview="yes">The device might be in manual-feed mode.</para>
+</content.unit>
+</entry><entry id="v12908453">
+<content.unit id="v78735244">
+<para id="v78735245" language="en_ww" forreview="yes">Verify that the device is not in manual feed mode and print your job again.</para>
+</content.unit>
+</entry></row><row id="v12908461" valign="top"><entry id="v12908462" valign="top">
+<content.unit id="v3047527">
+<para id="v4240741" language="en_ww">The pickup roller might be dirty or damaged.</para>
+</content.unit>
+</entry><entry id="v12908465">
+<content.unit id="v3047529">
+<para id="v4240743" language="en_ww" forreview="yes">Contact HP Customer Care. See <xref idref="PBS0080"/>or the support flyer that came in the box.</para>
+</content.unit>
+</entry></row><row id="v14008229" valign="top"><entry id="v14008230" valign="top">
+<content.unit id="v14008231">
+<para id="v14008232" language="en_ww" forreview="yes">The paper-length adjustment control in main tray is set at a length that is greater than the media size.</para>
+</content.unit>
+</entry><entry id="v14008233">
+<content.unit id="v14008234">
+<para id="v14008235" language="en_ww">Adjust the paper-length adjustment control to the correct length.</para>
+</content.unit>
+</entry></row></tbody></tgroup></table></section.body></section><break id="v28919180" entity.id="92849247"/><section id="PBS0280" entity.id="92849248" s-topic="no-cks"><title id="v9373359" entity.id="92849250">
+<content.unit id="v9373360">
+<para id="v9373361" language="en_ww" forreview="yes">Printed page is different from what appeared on screen<index.marker><primary>solving</primary><secondary.term><secondary>printed page differs from onscreen page</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><break id="v28919387" entity.id="92849249"/><section id="PBS0290" entity.id="92849473" s-topic="no-cks"><title id="v9373378" entity.id="92849810">
+<content.unit id="v9373379">
+<para id="v9373380" language="en_ww">Garbled, incorrect, or incomplete text<index.marker><primary>solving</primary><secondary.term><secondary>garbled text</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>incomplete text</secondary></secondary.term></index.marker><index.marker><primary>garbled text</primary></index.marker><index.marker><primary>text</primary><secondary.term><secondary>garbled</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28919423" entity.id="92849474"><list id="v9373381" bullet.type="circle"><list.item id="v9373382">
+<content.unit id="v9373383">
+<para id="v9373384" language="en_ww" forreview="yes">The wrong printer driver might have been selected when the software was installed. Make sure that the correct printer driver is selected in the printer <ui.element>Properties</ui.element>.</para>
+</content.unit>
+</list.item><list.item id="v9373385">
+<content.unit id="v9373386">
+<para id="v9373387" language="en_ww" forreview="yes">If a specific file prints garbled text, a problem might exist with that specific file. If a specific application prints garbled text, a problem might exist with that application. Make sure that the appropriate printer driver is selected.</para>
+</content.unit>
+</list.item><list.item id="v9373388">
+<content.unit id="v9373389">
+<para id="v9373390" language="en_ww" forreview="yes">A problem might exist with your software application. Try printing from another software application.</para>
+</content.unit>
+</list.item><list.item id="v9373391">
+<content.unit id="v9373392">
+<para id="v9373393" language="en_ww" forreview="yes">The USB cable might be loose or defective.</para>
+</content.unit>
+<list.sub id="v9373394" bullet.type="circle"><list.item.sub id="v9373395">
+<content.unit id="v9373396">
+<para id="v9373397" language="en_ww">Disconnect the cable and reconnect it at both ends.</para>
+</content.unit>
+</list.item.sub><list.item.sub id="v9373398">
+<content.unit id="v9373399">
+<para id="v9373400" language="en_ww">Try printing a job that you know works.</para>
+</content.unit>
+</list.item.sub><list.item.sub id="v9373401">
+<content.unit id="v9373402">
+<para id="v9373403" language="en_ww" forreview="yes">If possible, attach the cable and device to another computer, and try printing a job that you know works.</para>
+</content.unit>
+</list.item.sub><list.item.sub id="v9373404">
+<content.unit id="v9373405">
+<para id="v9373406" language="en_ww" forreview="yes">Try using a new USB 2.0 cable that is <measure.inline measure.type="metric">3 m</measure.inline><measure.inline measure.type="us">10 ft</measure.inline> or less in length.</para>
+</content.unit>
+</list.item.sub><list.item.sub id="v9373407">
+<content.unit id="v9373408">
+<para id="v9373409" language="en_ww" forreview="yes">Turn off the device and the computer. Remove the USB cable, and inspect both ends of the cable for damage. Reconnect the cable, making sure that the connections are tight. Make sure that the device is directly connected to the computer. Remove any switchboxes, tape backup drives, security keys, or any other devices that are attached between the USB port on the computer and the device. These devices can sometimes interfere with communication between the computer and the device. Restart the device and the computer.</para>
+</content.unit>
+</list.item.sub></list.sub></list.item></list></section.body></section><break id="v28919732" entity.id="92849847"/><section id="PBS0300" entity.id="92849848" s-topic="no-cks"><title id="v9373410" entity.id="92849849">
+<content.unit id="v9373411">
+<para id="v9373412" language="en_ww">Missing graphics or text, or blank pages<index.marker><primary>solving</primary><secondary.term><secondary>missing graphics or text</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>blank pages</secondary></secondary.term></index.marker><index.marker><primary>blank pages</primary></index.marker><index.marker><primary>missing</primary><secondary.term><secondary>graphics</secondary></secondary.term></index.marker><index.marker><primary>missing</primary><secondary.term><secondary>text</secondary></secondary.term></index.marker><index.marker><primary>graphics</primary><secondary.term><secondary>missing</secondary></secondary.term></index.marker><index.marker><primary>text</primary><secondary.term><secondary>missing</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28919768" entity.id="92849886"><list id="v9373413" bullet.type="circle"><list.item id="v9373414">
+<content.unit id="v9373415">
+<para id="v9373416" language="en_ww">Make sure that your file does not contain blank pages.</para>
+</content.unit>
+</list.item><list.item id="v9373417">
+<content.unit id="v9373418">
+<para id="v9373419" language="en_ww" forreview="yes">The sealing tape might still be in the print cartridge. Remove the print cartridge, and pull the tab on the end of the cartridge until the entire length of the tape is removed. Reinstall the print cartridge. See <xref idref="v77644110"/> for instructions. To check the device, print a configuration page. See <xref idref="MP0030"/> for instructions on how to print a configuration page.</para>
+</content.unit>
+</list.item><list.item id="v9373420">
+<content.unit id="v9373421">
+<para id="v9373422" language="en_ww" forreview="yes">The graphic settings in the printer <ui.element>Properties</ui.element> might not be correct for the type of job that you are printing. Try a different graphic setting in the printer Properties.</para>
+</content.unit>
+</list.item><list.item id="v9373423">
+<content.unit id="v9373424">
+<para id="v9373425" language="en_ww" forreview="yes">Clean the device, particularly the contacts between the print cartridge and the power supply.</para>
+</content.unit>
+</list.item></list></section.body></section><break id="v28919906" entity.id="92850036"/><section id="PBS0310" entity.id="92850037" s-topic="no-cks"><title id="v9373426" entity.id="92850150">
+<content.unit id="v9373427">
+<para id="v9373428" language="en_ww">Page format is different than on another HP LaserJet printer</para>
+</content.unit>
+</title><section.body id="v28919942" entity.id="92850038">
+<content.unit id="v9373429">
+<para id="v9373430" language="en_ww" forreview="yes">If you used an older or different HP LaserJet printer driver (printer software) to create the document, or if the printer <ui.element>Properties</ui.element> settings in the software are different, the page format might change when you try to print using your new printer driver or settings. To help eliminate this problem, try the following:</para>
+</content.unit>
+<list id="v9373431" bullet.type="circle"><list.item id="v9373432">
+<content.unit id="v9373433">
+<para id="v9373434" language="en_ww" forreview="yes">Create documents and print them using the same printer driver (printer software) and printer <ui.element>Properties</ui.element> settings regardless of which HP LaserJet printer you use to print them.</para>
+</content.unit>
+</list.item><list.item id="v9373435">
+<content.unit id="v9373436">
+<para id="v9373437" language="en_ww" forreview="yes">Change the resolution, paper size, font settings, and other settings.</para>
+</content.unit>
+</list.item></list></section.body></section><break id="v28920045" entity.id="92850187"/><section id="PBS0320" entity.id="92850188" s-topic="no-cks"><title id="v9373438" entity.id="92850263">
+<content.unit id="v9373439">
+<para id="v9373440" language="en_ww">Graphics quality<index.marker><primary>graphics</primary><secondary.term><secondary>poor quality</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>poor graphics quality</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28920081" entity.id="92850189">
+<content.unit id="v9373441">
+<para id="v9373442" language="en_ww" forreview="yes">The graphics settings might be unsuitable for your print job. Check the graphic settings, such as resolution, in the printer <ui.element>Properties</ui.element> and adjust them as necessary</para>
+</content.unit>
+<note id="v9373443">
+<content.unit id="v9373444">
+<para id="v9373445" language="en_ww" forreview="yes">You might lose some resolution when converting from one graphics format to another.</para>
+</content.unit>
+</note></section.body></section></section><break id="v28920182" entity.id="92850300"/><section id="PBS0330" entity.id="132337682" s-topic="no-cks"><title id="v9373448" entity.id="132337714">
+<content.unit id="v9373449">
+<para id="v9373450" language="en_ww">Printer software problems<index.marker><primary>printer</primary><secondary.term><secondary>software problems</secondary></secondary.term></index.marker><index.marker><primary>software</primary><secondary.term><secondary>problems</secondary></secondary.term></index.marker><index.marker><primary>errors</primary><secondary.term><secondary>software</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>printer software problems</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v28920218" entity.id="132338461"><table id="PBS0331" s-topic="no-cks" indent="yes"><title id="v9373451">
+<content.unit id="v9373452">
+<para id="v9373453" language="en_ww">Printer software problems</para>
+</content.unit>
+</title><tgroup id="v9373454" align="left" char="." charoff="50" cols="2"><thead id="v9373455" valign="bottom"><row id="v9373456"><entry id="v9373457">
+<content.unit id="v9373458">
+<para id="v9373459" language="en_ww">Problem</para>
+</content.unit>
+</entry><entry id="v9373460">
+<content.unit id="v9373461">
+<para id="v9373462" language="en_ww">Solution</para>
+</content.unit>
+</entry></row></thead><tbody id="v9373463" valign="top"><row id="v9373464"><entry id="v9373465">
+<content.unit id="v9373466">
+<para id="v9373467" language="en_ww" forreview="yes">The printer icon is not visible in the Printer folder</para>
+</content.unit>
+</entry><entry id="v9373468"><list id="v9373469" bullet.type="circle"><list.item id="v9373470">
+<content.unit id="v9373471">
+<para id="v9373472" language="en_ww" forreview="yes">Reinstall the printer software. In the Windows task bar, click <ui.element>Start</ui.element>, click <ui.element>Programs</ui.element>, click <ui.element>HP</ui.element>, click your printer, and click <ui.element>Uninstall</ui.element>. Install the printer software from the CD-ROM.</para>
+</content.unit>
+<note id="v9373473">
+<content.unit id="v9373474">
+<para id="v9373475" language="en_ww">Close any applications that are running. To close an application that has an icon in the system tray, right-click the icon, and select <ui.element>Close</ui.element> or <ui.element>Disable</ui.element>.</para>
+</content.unit>
+</note></list.item><list.item id="v9373476">
+<content.unit id="v9373477">
+<para id="v9373478" language="en_ww">Try plugging the USB cable into a different USB port on the PC.</para>
+</content.unit>
+</list.item></list></entry></row><row id="v9373482"><entry id="v9373483">
+<content.unit id="v9373484">
+<para id="v9373485" language="en_ww">An error message was displayed during the software installation</para>
+</content.unit>
+</entry><entry id="v9373486"><list id="v9373487" bullet.type="circle"><list.item id="v9373488">
+<content.unit id="v9373489">
+<para id="v9373490" language="en_ww" forreview="yes">Reinstall the printer software. In the Windows task bar, click <ui.element>Start</ui.element>, click <ui.element>Programs</ui.element>, click <ui.element>HP</ui.element>, click your printer, and click <ui.element>Uninstall</ui.element>. Install the printer software from the CD-ROM.</para>
+</content.unit>
+<note id="v9373491">
+<content.unit id="v9373492">
+<para id="v9373493" language="en_ww">Close any applications that are running. To close an application that has an icon in the task bar, right-click the icon, and select <ui.element>Close</ui.element> or <ui.element>Disable</ui.element>.</para>
+</content.unit>
+</note></list.item><list.item id="v9373494">
+<content.unit id="v9373495">
+<para id="v9373496" language="en_ww">Check the amount of free space on the drive where you are installing the printer software. If necessary, free up as much space as you can, and reinstall the printer software.</para>
+</content.unit>
+</list.item><list.item id="v9373497">
+<content.unit id="v9373498">
+<para id="v9373499" language="en_ww">If necessary, run the Disk Defragmenter, and reinstall the printer software.</para>
+</content.unit>
+</list.item></list></entry></row><row id="v9373500"><entry id="v9373501">
+<content.unit id="v9373502">
+<para id="v9373503" language="en_ww">The printer is in Ready mode, but nothing prints</para>
+</content.unit>
+</entry><entry id="v9373504"><list id="v9373505" bullet.type="circle"><list.item id="v9373506">
+<content.unit id="v9373507">
+<para id="v9373508" language="en_ww">Print a Configuration page from the control panel of the printer, and verify the printer functionality.</para>
+</content.unit>
+</list.item><list.item id="v9373509">
+<content.unit id="v9373510">
+<para id="v9373511" language="en_ww">Verify that all of the cables are properly seated and within specifications. This includes the USB, network, and power cables. Try a new cable.</para>
+</content.unit>
+</list.item></list></entry></row></tbody></tgroup></table></section.body></section><break id="v28920810" entity.id="92850951"/><section id="v40883130" entity.id="92844704" s-topic="no-cks"><title id="v40883131" entity.id="92844707">
+<content.unit id="v40883132">
+<para id="v40883134" language="en_ww">Common Macintosh problems<index.marker><primary>Macintosh</primary><secondary.term><secondary>problems, solving</secondary></secondary.term></index.marker><index.marker><primary>solving</primary><secondary.term><secondary>Macintosh problems</secondary></secondary.term></index.marker></para>
+</content.unit>
+</title><section.body id="v77629709" entity.id="92844747"><issue.cause.solution.group id="v77629718" indent="no" s-topic="yes-cks"><title id="v77629719">
+<content.unit id="v77629720">
+<para id="v77629721" language="en_ww">Problems with Mac OS X</para>
+</content.unit>
+</title><issue.cause.solution id="v77629745"><issue id="v77629746">
+<content.unit id="v77629747">
+<para id="v77629748" language="en_ww">The printer driver is not listed in the Print Center or Printer Setup Utility.<index.marker><primary>driver</primary><secondary.term><secondary>Macintosh, problem solving</secondary></secondary.term></index.marker><index.marker><primary>Macintosh</primary><secondary.term><secondary>driver, problem solving</secondary></secondary.term></index.marker></para>
+</content.unit>
+</issue><cause.and.solution id="v77629772"><cause id="v77629773">
+<content.unit id="v77629774">
+<para id="v77629777" language="en_ww" forreview="yes">The software might not have been installed or was installed incorrectly.</para>
+</content.unit>
+</cause><solution id="v77629807">
+<content.unit id="v77629808">
+<para id="v77629809" language="en_ww" forreview="yes">Make sure that the PM and PE plug-ins are in the following hard-drive folder: <code.example>Library/Printers/hp/laserjet/&lt;product_name&gt;</code.example>. If necessary, reinstall the software. See the <document.ref product.number="xxxx-xxxx">Getting Started Guide</document.ref>.</para>
+</content.unit>
+</solution></cause.and.solution></issue.cause.solution><issue.cause.solution id="v77629886"><issue id="v77629887">
+<content.unit id="v77629888">
+<para id="v77629889" language="en_ww" forreview="yes">The device name, IP address, or Rendezvous or Bonjour host name does not appear in the printer list in the Print Center or Printer Setup Utility.</para>
+</content.unit>
+</issue><cause.and.solution id="v77629913"><cause id="v77629914">
+<content.unit id="v77629915">
+<para id="v77629916" language="en_ww" forreview="yes">The device might not be ready.<index.marker><primary>IP address</primary></index.marker></para>
+</content.unit>
+</cause><solution id="v77629940">
+<content.unit id="v77629941">
+<para id="v77629942" language="en_ww" forreview="yes">Make sure that the cables are connected correctly, the device is on, and the ready light is on. If you are connecting through a USB or Ethernet hub, try connecting directly to the computer or use a different port.</para>
+</content.unit>
+</solution></cause.and.solution><cause.and.solution id="v77629966"><cause id="v77629967">
+<content.unit id="v77629968">
+<para id="v77629969" language="en_ww">The wrong connection type might be selected.</para>
+</content.unit>
+</cause><solution id="v77629993">
+<content.unit id="v77629994">
+<para id="v77629995" language="en_ww" forreview="yes">Make sure that USB, IP Printing, or Rendezvous or Bonjour is selected, depending on the type of connection that exists between the device and the computer.</para>
+</content.unit>
+</solution></cause.and.solution><cause.and.solution id="v77630019"><cause id="v77630020">
+<content.unit id="v77630021">
+<para id="v77630022" language="en_ww" forreview="yes">The wrong device name, IP address, or Rendezvous or Bonjour host name is being used.</para>
+</content.unit>
+</cause><solution id="v77630046">
+<content.unit id="v77630047">
+<para id="v77630048" language="en_ww" forreview="yes">Print a configuration page to check the device name, IP address, or Rendezvous or Bonjour host name. Verify that the name, IP address, or Rendezvous or Bonjour host name on the configuration page matches the device name, IP address, or Rendezvous or Bonjour host name in the Print Center or Printer Setup Utility.</para>
+</content.unit>
+</solution></cause.and.solution><cause.and.solution id="v77630072"><cause id="v77630073">
+<content.unit id="v77630074">
+<para id="v77630075" language="en_ww">The interface cable might be defective or of poor quality.</para>
+</content.unit>
+</cause><solution id="v77630099">
+<content.unit id="v77630100">
+<para id="v77630101" language="en_ww">Replace the interface cable. Make sure to use a high-quality cable.</para>
+</content.unit>
+</solution></cause.and.solution></issue.cause.solution><issue.cause.solution id="v77630125"><issue id="v77630126">
+<content.unit id="v77630127">
+<para id="v77630128" language="en_ww" forreview="yes">The printer driver does not automatically set up your selected device in the Print Center or Printer Setup Utility.</para>
+</content.unit>
+</issue><cause.and.solution id="v77630152"><cause id="v77630153">
+<content.unit id="v77630154">
+<para id="v77630155" language="en_ww" forreview="yes">The device might not be ready.</para>
+</content.unit>
+</cause><solution id="v77630179">
+<content.unit id="v77630180">
+<para id="v77630181" language="en_ww" forreview="yes">Make sure that the cables are connected correctly, the device is on, and the ready light is on. If you are connecting through a USB or Ethernet hub, try connecting directly to the computer or use a different port.</para>
+</content.unit>
+</solution></cause.and.solution><cause.and.solution id="v77630205"><cause id="v77630206">
+<content.unit id="v77630207">
+<para id="v77630208" language="en_ww" forreview="yes">The software might not have been installed or was installed incorrectly.</para>
+</content.unit>
+</cause><solution id="v77630232">
+<content.unit id="v77630233">
+<para id="v77630234" language="en_ww" forreview="yes">Make sure that the printer PPD is in the following hard-drive folder: <code.example>Library/Printers/PPDs/Contents/Resources/&lt;lang&gt;.lproj</code.example>, where &lt;lang&gt; is the two-letter language code for the language that you are using. If necessary, reinstall the software. See the <document.ref product.number="xxxx-xxxx">Getting Started Guide</document.ref>.</para>
+</content.unit>
+</solution></cause.and.solution><cause.and.solution id="v77630258"><cause id="v77630259">
+<content.unit id="v77630260">
+<para id="v77630261" language="en_ww">The PostScript Printer Description (PPD) file is corrupt.</para>
+</content.unit>
+</cause><solution id="v77630285">
+<content.unit id="v77630286">
+<para id="v77630287" language="en_ww" forreview="yes">Delete the PPD file from the following hard-drive folder: <code.example>Library/Printers/PPDs/Contents/Resources/&lt;lang&gt;.lproj</code.example>, where &lt;lang&gt; is the two-letter language code for the language that you are using. Reinstall the software. See the <document.ref product.number="xxxx-xxxx">Getting Started Guide</document.ref>.</para>
+</content.unit>
+</solution></cause.and.solution><cause.and.solution id="v77630311"><cause id="v77630312">
+<content.unit id="v77630313">
+<para id="v77630314" language="en_ww" forreview="yes">The device might not be ready.</para>
+</content.unit>
+</cause><solution id="v77630338">
+<content.unit id="v77630339">
+<para id="v77630340" language="en_ww" forreview="yes">Make sure that the cables are connected correctly, the device is on, and the ready light is on. If you are connecting through a USB or Ethernet hub, try connecting directly to the computer or use a different port.</para>
+</content.unit>
+</solution></cause.and.solution><cause.and.solution id="v77630364"><cause id="v77630365">
+<content.unit id="v77630366">
+<para id="v77630367" language="en_ww">The interface cable might be defective or of poor quality.</para>
+</content.unit>
+</cause><solution id="v77630391">
+<content.unit id="v77630392">
+<para id="v77630393" language="en_ww">Replace the interface cable. Make sure to use a high-quality cable.</para>
+</content.unit>
+</solution></cause.and.solution></issue.cause.solution><issue.cause.solution id="v77630417"><issue id="v77630418">
+<content.unit id="v77630419">
+<para id="v77630420" language="en_ww" forreview="yes">A print job was not sent to the device that you wanted.</para>
+</content.unit>
+</issue><cause.and.solution id="v77630444"><cause id="v77630445">
+<content.unit id="v77630446">
+<para id="v77630447" language="en_ww">The print queue might be stopped.</para>
+</content.unit>
+</cause><solution id="v77630471">
+<content.unit id="v77630472">
+<para id="v77630473" language="en_ww">Restart the print queue. Open <ui.element>print monitor</ui.element> and select <ui.element>Start Jobs</ui.element>.</para>
+</content.unit>
+</solution></cause.and.solution><cause.and.solution id="v77630497"><cause id="v77630498">
+<content.unit id="v77630499">
+<para id="v77630500" language="en_ww" forreview="yes">The wrong device name or IP address is being used. Another device with the same or similar name, IP address, or Rendezvous or Bonjour host name might have received your print job.</para>
+</content.unit>
+</cause><solution id="v77630524">
+<content.unit id="v77630525">
+<para id="v77630526" language="en_ww" forreview="yes">Print a configuration page to check the device name, IP address, or Rendezvous or Bonjour host name. Verify that the name, IP address, or Rendezvous or Bonjour host name on the configuration page matches the device name, IP address, or Rendezvous or Bonjour host name in the Print Center or Printer Setup Utility.</para>
+</content.unit>
+</solution></cause.and.solution></issue.cause.solution><issue.cause.solution id="v77630550"><issue id="v77630551">
+<content.unit id="v77630552">
+<para id="v77630553" language="en_ww">You are unable to print from a third-party USB card.</para>
+</content.unit>
+</issue><cause.and.solution id="v77630577"><cause id="v77630578">
+<content.unit id="v77630579">
+<para id="v77630580" language="en_ww">This error occurs when the software for USB printers is not installed.<index.marker><primary>USB port</primary><secondary.term><secondary>troubleshooting Macintosh</secondary></secondary.term></index.marker><index.marker><primary>ports, troubleshooting Macintosh</primary></index.marker><index.marker><primary>Macintosh</primary><secondary.term><secondary>USB card, troubleshooting</secondary></secondary.term></index.marker></para>
+</content.unit>
+</cause><solution id="v77630604">
+<content.unit id="v77630605">
+<para id="v77630606" language="en_ww">When adding a third-party USB card, you might need the Apple USB Adapter Card Support software. The most current version of this software is available from the Apple Web site.</para>
+</content.unit>
+</solution></cause.and.solution></issue.cause.solution><issue.cause.solution id="v77630630"><issue id="v77630631">
+<content.unit id="v77630632">
+<para id="v77630633" language="en_ww" forreview="yes">When connected with a USB cable, the device does not appear in the Print Center or Printer Setup Utility after the driver is selected.</para>
+</content.unit>
+</issue><cause.and.solution id="v77630657"><cause id="v77630658">
+<content.unit id="v77630659">
+<para id="v77630660" language="en_ww">This problem is caused by either a software or a hardware component.</para>
+</content.unit>
+</cause><solution id="v77630684">
+<content.unit id="v77630685">
+<para id="v77630686" language="en_ww">Software troubleshooting</para>
+</content.unit>
+<list id="v77630710" bullet.type="circle"><list.item id="v77630711">
+<content.unit id="v77630712">
+<para id="v77630713" language="en_ww">Check that your Macintosh supports USB.</para>
+</content.unit>
+</list.item><list.item id="v77630737">
+<content.unit id="v77630738">
+<para id="v77630739" language="en_ww" forreview="yes">Verify that your Macintosh operating system is Mac OS X V10.2 or later.</para>
+</content.unit>
+</list.item><list.item id="v77630763">
+<content.unit id="v77630764">
+<para id="v77630765" language="en_ww">Ensure that your Macintosh has the appropriate USB software from Apple.</para>
+</content.unit>
+</list.item></list>
+<content.unit id="v77630789">
+<para id="v77630790" language="en_ww">Hardware troubleshooting</para>
+</content.unit>
+<list id="v77630814" bullet.type="circle"><list.item id="v77630815">
+<content.unit id="v77630816">
+<para id="v77630817" language="en_ww" forreview="yes">Check that the device is turned on.</para>
+</content.unit>
+</list.item><list.item id="v77630841">
+<content.unit id="v77630842">
+<para id="v77630843" language="en_ww">Verify that the USB cable is connected correctly.</para>
+</content.unit>
+</list.item><list.item id="v77630867">
+<content.unit id="v77630868">
+<para id="v77630869" language="en_ww">Check that you are using the appropriate high-speed USB cable.</para>
+</content.unit>
+</list.item><list.item id="v77630893">
+<content.unit id="v77630894">
+<para id="v77630895" language="en_ww">Ensure that you do not have too many USB devices drawing power from the chain. Disconnect all of the devices from the chain, and connect the cable directly to the USB port on the host computer.</para>
+</content.unit>
+</list.item><list.item id="v77630919">
+<content.unit id="v77630920">
+<para id="v77630921" language="en_ww">Check to see if more than two nonpowered USB hubs are connected in a row on the chain. Disconnect all of the devices from the chain and connect the cable directly to the USB port on the host computer.</para>
+</content.unit>
+<note id="v77630945">
+<content.unit id="v77630946">
+<para id="v77630947" language="en_ww">The iMac keyboard is a nonpowered USB hub.</para>
+</content.unit>
+</note></list.item></list></solution></cause.and.solution></issue.cause.solution></issue.cause.solution.group></section.body></section><break id="v28914894" entity.id="92846546"/><section id="PBS0540" entity.id="92857009" s-topic="no-cks"><title id="v9374117" entity.id="92857010">
+<content.unit id="v9374118">
+<para id="v9374119" language="en_ww" forreview="yes">Network-setup problem-solving</para>
+</content.unit>
+</title><section.body id="v28926546" entity.id="92857047">
+<content.unit id="v9374120">
+<para id="v9374121" language="en_ww" forreview="yes">If the computer cannot discover the networked device, perform the following steps:</para>
+</content.unit>
+<task id="v9374122" s-topic="no-cks"><step.group id="v28926581"><step id="v9374123"><step.body id="v28926583">
+<content.unit id="v9374124">
+<para id="v9374125" language="en_ww">Check the cables to ensure that they are properly connected. Check all of the following connections:</para>
+</content.unit>
+<list id="v9374126" bullet.type="circle"><list.item id="v9374127">
+<content.unit id="v9374128">
+<para id="v9374129" language="en_ww">Power cables</para>
+</content.unit>
+</list.item><list.item id="v9374130">
+<content.unit id="v9374131">
+<para id="v9374132" language="en_ww" forreview="yes">Cables between the device and the hub or switch</para>
+</content.unit>
+</list.item><list.item id="v9374133">
+<content.unit id="v9374134">
+<para id="v9374135" language="en_ww">Cables between the hub or switch and the computer</para>
+</content.unit>
+</list.item><list.item id="v9374136">
+<content.unit id="v9374137">
+<para id="v9374138" language="en_ww">Cables to and from the modem or Internet connection, if applicable</para>
+</content.unit>
+</list.item></list></step.body></step><step id="v9374139"><step.body id="v28926755">
+<content.unit id="v9374140">
+<para id="v9374141" language="en_ww">Verify that the computer&apos;s network connections are working properly (Windows only):</para>
+</content.unit>
+<list id="v9374142" bullet.type="circle"><list.item id="v9374143">
+<content.unit id="v9374144">
+<para id="v9374145" language="en_ww">On the Windows desktop, double-click <ui.element>My Network Places</ui.element> or <ui.element>Network Neighborhood</ui.element>.</para>
+</content.unit>
+</list.item><list.item id="v9374146">
+<content.unit id="v9374147">
+<para id="v9374148" language="en_ww">Click the <ui.element>Entire Network</ui.element> link.</para>
+</content.unit>
+</list.item><list.item id="v9374149">
+<content.unit id="v9374150">
+<para id="v9374151" language="en_ww">Click the <ui.element>Entire Contents</ui.element> link.</para>
+</content.unit>
+</list.item><list.item id="v9374152">
+<content.unit id="v9374153">
+<para id="v9374154" language="en_ww">Double-click one of the network icons, and make sure that some devices are listed.</para>
+</content.unit>
+</list.item></list></step.body></step><step id="v9374155"><step.body id="v28926927">
+<content.unit id="v9374156">
+<para id="v9374157" language="en_ww">Verify that the network connection is active:</para>
+</content.unit>
+<list id="v9374158" bullet.type="circle"><list.item id="v9374159">
+<content.unit id="v9374160">
+<para id="v9374161" language="en_ww" forreview="yes">Check the network light on the network (RJ-45) connector on the back of the device.</para>
+</content.unit>
+</list.item><list.item id="v9374162">
+<content.unit id="v9374163">
+<para id="v9374164" language="en_ww" forreview="yes">If one of the lights is on solid, the device is connected to the network.</para>
+</content.unit>
+</list.item><list.item id="v9374165">
+<content.unit id="v9374166">
+<para id="v9374167" language="en_ww" forreview="yes">If both network lights are off, check the cable connections from the device to the gateway, switch, or hub to ensure that the connections are secure.</para>
+</content.unit>
+</list.item><list.item id="v9374168">
+<content.unit id="v9374169">
+<para id="v9374170" language="en_ww" forreview="yes">If the connections are secure, turn off the power to the device for at least 10 seconds, and then turn on the power to the device.</para>
+</content.unit>
+</list.item></list></step.body></step><step id="v9374171"><step.body id="v28927099">
+<content.unit id="v9374172">
+<para id="v9374173" language="en_ww" forreview="yes">Print a Network Configuration page. See <xref idref="MP0030"/>.</para>
+</content.unit>
+<list id="v9374179" bullet.type="circle"><list.item id="v9374180">
+<content.unit id="v9374181">
+<para id="v9374182" language="en_ww" forreview="yes">On the Network Configuration page, see if a non-zero IP address is assigned to the device.</para>
+</content.unit>
+</list.item><list.item id="v9374183">
+<content.unit id="v9374184">
+<para id="v9374185" language="en_ww">If the Network Configuration page does not have a valid, non-zero IP address, reset the HP internal network port to the factory defaults by pressing the Go and Cancel buttons at the same time.</para>
+</content.unit>
+<content.unit id="v78642216">
+<para id="v78642217" language="en_ww" forreview="yes">After the Attention, Ready, and Go lights finish cycling, the device returns to a Ready state and the reset is complete.</para>
+</content.unit>
+</list.item><list.item id="v9374186">
+<content.unit id="v9374187">
+<para id="v9374188" language="en_ww" forreview="yes">Two minutes after the device reaches the Ready state, print another Network Configuration page, and check to see if a valid IP address is assigned to the device.</para>
+</content.unit>
+</list.item><list.item id="v9374189">
+<content.unit id="v9374190">
+<para id="v9374191" language="en_ww" forreview="yes">If the IP address is still zeros, contact HP support. See <xref idref="v56381991"/>.</para>
+</content.unit>
+</list.item></list></step.body></step></step.group></task></section.body></section></chapter>
